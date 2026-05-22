@@ -1,0 +1,37 @@
+/* Container styling for the Mixer */
+.mixer-panel {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    color: #fff;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Elegant Select & Input Boxes */
+select, input[type="number"] {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 5px;
+    padding: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* The 'MIX' Button - High Contrast */
+.mix-btn {
+    background: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.mix-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,255,255,0.5);
+}

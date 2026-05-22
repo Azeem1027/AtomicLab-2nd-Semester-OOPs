@@ -1,0 +1,39 @@
+/* The pH Goal Highlight */
+.goal-text {
+    color: #f1c40f;
+    text-shadow: 0 0 10px rgba(241, 196, 15, 0.5);
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+/* Acid/Base Action Buttons */
+.action-btn {
+    background: rgba(255, 255, 255, 0.85);
+    border-bottom: 3px solid #bdc3c7;
+    border-radius: 4px;
+    padding: 8px 15px;
+    font-weight: 600;
+    color: #2c3e50;
+    transition: 0.1s;
+}
+
+.action-btn:active {
+    transform: translateY(2px);
+    border-bottom: 1px solid #bdc3c7;
+}
+
+/* Submit Button - Success Green Glow */
+.submit-btn {
+    background: #ecf0f1;
+    border: 2px solid #27ae60;
+    border-radius: 50px;
+    padding: 10px 30px;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+.submit-btn:hover {
+    background: #27ae60;
+    color: white;
+    box-shadow: 0 0 20px rgba(39, 174, 96, 0.4);
+}

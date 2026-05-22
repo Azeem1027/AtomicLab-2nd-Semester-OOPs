@@ -1,0 +1,21 @@
+/* The Progress Bar Container */
+.neon-bar {
+    -fx-background-color: transparent;
+}
+
+/* The Filling Part (Purple to Cyan Gradient) */
+.neon-bar > .bar {
+    -fx-background-color: linear-gradient(to right, #bc13fe, #00f2ff);
+    -fx-background-insets: 0;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 242, 255, 0.8), 15, 0.5, 0, 0);
+}
+
+/* The Empty Track */
+.neon-bar > .track {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(0, 242, 255, 0.3);
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+}

@@ -1,0 +1,33 @@
+/* --- Amber Chemistry Glass Theme --- */
+.beautful-buttom {
+    /* Base Amber Glass Style */
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 165, 0, 0.7), rgba(200, 80, 0, 0.8));
+    -fx-background-radius: 20;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-radius: 20;
+    -fx-border-width: 1.5;
+    -fx-padding: 12 40 12 40;
+    -fx-text-fill: white;
+    -fx-font-family: "Arial";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 140, 0, 0.6), 15, 0.5, 0, 0);
+}
+
+/* Keep your hover and pressed effects below this block */
+/* Hover Effect - Bright Gold Glow */
+.beautful-buttom:hover {
+    -fx-background-color: linear-gradient(to bottom, #ffcc33, #ff8c00);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 204, 51, 0.8), 20, 0.5, 0, 0);
+}
+
+/* Pressed Effect - Darkens slightly */
+.beautful-buttom:pressed {
+    -fx-scale-x: 0.92;
+    -fx-scale-y: 0.92;
+    -fx-background-color: #cc6600;
+    -fx-effect: none;
+}

@@ -1,0 +1,33 @@
+/* Color-coded glowing buttons */
+.btn-proton {
+    background-color: #ff4d4d;
+    box-shadow: 0 0 10px #ff4d4d;
+    color: white;
+}
+
+.btn-electron {
+    background-color: #ffcc00;
+    box-shadow: 0 0 10px #ffcc00;
+    color: #333;
+}
+
+.btn-neutron {
+    background-color: #9e9e9e;
+    box-shadow: 0 0 10px #9e9e9e;
+    color: white;
+}
+
+/* Global Button Hover for Subatomic Particles */
+.atomic-btn {
+    border: none;
+    border-radius: 4px;
+    padding: 12px 24px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.atomic-btn:hover {
+    filter: brightness(1.2);
+    box-shadow: 0 0 20px currentColor;
+}

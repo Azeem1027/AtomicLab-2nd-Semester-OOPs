@@ -1,0 +1,50 @@
+[
+  {
+    "input1": "Sulfur",
+    "input2": "Iodine",
+    "resultcolor": "Sulfur Monoiodide",
+    "hexcolor": "#FF0000"
+  },
+  {
+    "input1": "Sulfur",
+    "input2": "Chlorine",
+    "resultcolor": "Disulfur Dichloride",
+    "hexcolor": "#FFD700"
+  },
+  {
+    "input1": "Iodine",
+    "input2": "Chlorine",
+    "resultcolor": "Iodine Monochloride",
+    "hexcolor": "#8B0000"
+  },
+  {
+    "input1": "Selenium",
+    "input2": "Chlorine",
+    "resultcolor": "Selenium Tetrachloride",
+    "hexcolor": "#EEE8AA"
+  },
+  {
+    "input1": "Phosphorus",
+    "input2": "Bromine",
+    "resultcolor": "Phosphorus Tribromide",
+    "hexcolor": "#FFFFFF"
+  },
+  {
+    "input1": "Gallium",
+    "input2": "Chlorine",
+    "resultcolor": "Gallium Trichloride",
+    "hexcolor": "#F5F5F5"
+  },
+  {
+    "input1": "Vanadium",
+    "input2": "Chlorine",
+    "resultcolor": "Vanadium Tetrachloride",
+    "hexcolor": "#A52A2A"
+  },
+  {
+    "input1": "Chromium",
+    "input2": "Chlorine",
+    "resultcolor": "Chromyl Chloride",
+    "hexcolor": "#800000"
+  }
+]
